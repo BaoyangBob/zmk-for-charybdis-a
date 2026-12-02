@@ -343,7 +343,7 @@
         };
 
         ps {
-            bindings = <&kp LS(PRINTSCREEN)>;
+            bindings = <&kp LS(LA(LC(LG(F14))))>;
             key-positions = <48 54 53 49 50>;
             timeout-ms = <200>;
         };
@@ -417,7 +417,7 @@
 
             sensor-bindings =
                 <&scroll_vertical_encoder>,
-                // 编码器1：上下滚动,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+                // 编码器1：上下滚动,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
                 <&scroll_horizontal_encoder>;
 
             // 编码器2：左右滚动
@@ -430,7 +430,7 @@
 &trans  &trans  &trans  &trans         &trans     &trans                     &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT_ARROW  &kp END   &kp PAGE_DOWN
 &trans  &trans  &trans  &trans         &trans     &trans                     &trans          &trans          &trans        &trans           &trans    &trans
                         &kp BACKSPACE  &kp SPACE  &kp DELETE                 &trans          &trans
-                                       &kp ENTER  &kp LA(LS(LC(LG(F20))))    &trans
+                                       &kp ENTER  &kp LA(LS(LC(LG(F13))))    &trans
             >;
         };
 
